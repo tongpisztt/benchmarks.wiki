@@ -1,12 +1,12 @@
 Case 1 : Single container running one microservice (With cgroups)
 ***
-     **VM** 
+
      - [x] Linpack
      - [ ] STREAM
      - [ ] Bonnie++  
      - [ ] Netperf 
  
-     **Ubuntu Server**    
+        
      - [x] Linpack
      - [ ] STREAM
      - [ ] Bonnie++  
