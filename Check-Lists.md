@@ -1,7 +1,6 @@
 Case 1 : Single container running one microservice (With cgroups)
 ***
-
-     - [x] Linpack
+    `- [x] Linpack
      - [ ] STREAM
      - [ ] Bonnie++  
      - [ ] Netperf 
@@ -10,7 +9,8 @@ Case 1 : Single container running one microservice (With cgroups)
      - [x] Linpack
      - [ ] STREAM
      - [ ] Bonnie++  
-     - [ ] Netperf 
+     - [ ] Netperf`
+      
                   
 Case 2 : Single container running multiple microservices (No cgroups)
 ***
