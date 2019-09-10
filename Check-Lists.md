@@ -1,6 +1,10 @@
 Case 1 : Single container running one microservice (With cgroups)
 ***
-   * Linpack * STREAM * Bonnie++ * Netperf
+   VM                               Ubuntu Server
+     * Linpack                        * Linpack
+     * STREAM                         * STREAM
+     * Bonnie++                       * Bonnie++
+     * Netperf                        * Netperf
 Case 2 : Single container running multiple microservices (No cgroups)
 ***
 
