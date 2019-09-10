@@ -1,11 +1,11 @@
 Case 1 : Single container running one microservice (With cgroups)
 ***
-    `- [x] Linpack
+# To do
+     - [x] Linpack
      - [ ] STREAM
      - [ ] Bonnie++  
      - [ ] Netperf 
  
-        
      - [x] Linpack
      - [ ] STREAM
      - [ ] Bonnie++  
