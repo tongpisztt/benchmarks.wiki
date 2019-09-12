@@ -16,15 +16,15 @@
 ### Case 2 : Single container running multiple microservices (No cgroups)
 
 **Run container on VM(Ubuntu16.04)**
-- [ ] Linpack & Linpack
-- [ ] Linpack & STREAM
+- [x] Linpack & Linpack
+- [x] Linpack & STREAM
 - [ ] Linpack & Bonnie++
 - [ ] Linpack & Netperf
-- [ ] STREAM & STREAM
+- [x] STREAM & STREAM
 - [ ] Bonnie++ & Bonnie++
-- [ ] Bonnie++ & STREAM
-- [ ] Netperf & Netperf
-- [ ] Netperf & STREAM
+- [x] Bonnie++ & STREAM
+- [x] Netperf & Netperf
+- [x] Netperf & STREAM
 - [ ] Netperf & Bonnie++
 
 **Run container on Ubuntu 16.04 Server**
@@ -33,7 +33,7 @@
 - [ ] Linpack & Bonnie++
 - [ ] Linpack & Netperf
 - [ ] STREAM & STREAM
-- [ ] Bonnie++ & Bonnie++
+- [x] Bonnie++ & Bonnie++
 - [ ] Bonnie++ & STREAM
 - [ ] Netperf & Netperf
 - [ ] Netperf & STREAM
