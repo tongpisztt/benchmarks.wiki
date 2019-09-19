@@ -35,8 +35,8 @@
 - [x] STREAM & STREAM
 - [x] Bonnie++ & Bonnie++
 - [x] Bonnie++ & STREAM
-- [ ] Netperf & Netperf
-- [ ] Netperf & STREAM
+- [x] Netperf & Netperf
+- [x] Netperf & STREAM
 - [x] Netperf & Bonnie++
 
 ***
