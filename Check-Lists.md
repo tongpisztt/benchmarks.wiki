@@ -32,12 +32,12 @@
 - [ ] Linpack & STREAM
 - [ ] Linpack & Bonnie++
 - [ ] Linpack & Netperf
-- [ ] STREAM & STREAM
+- [x] STREAM & STREAM
 - [x] Bonnie++ & Bonnie++
-- [ ] Bonnie++ & STREAM
+- [x] Bonnie++ & STREAM
 - [ ] Netperf & Netperf
 - [ ] Netperf & STREAM
-- [ ] Netperf & Bonnie++
+- [x] Netperf & Bonnie++
 
 ***
 ### Case 3a : Multiple containers each running one microservice (No cgroups)
